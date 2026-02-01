@@ -1,0 +1,18 @@
+#title{
+    text-align: center;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    color:black;
+    margin-inline-start: 65px;
+    font-size: 20px;
+}
+
+body{
+    background: #ffb8b8;
+    background: linear-gradient(322deg,rgba(255, 184, 184, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
